@@ -1,0 +1,6 @@
+
+
+[[mgr.append_keymap]]
+on = "C"
+run = "shell 'code \"$@\"'"
+desc = "Open in Visual Studio Code"

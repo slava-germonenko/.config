@@ -1,0 +1,8 @@
+[mgr]
+ratio = [1,2,2]
+
+[opener]
+edit = [
+    { run = 'nvim "$@"', block = true, desc = "Neovim" },
+    { run = 'code "$@"', desc = "VS Code" },
+]
