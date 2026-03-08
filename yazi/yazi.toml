@@ -5,4 +5,5 @@ ratio = [1,2,2]
 edit = [
     { run = 'nvim "$@"', block = true, desc = "Neovim" },
     { run = 'code "$@"', desc = "VS Code" },
+    { run = 'cursor "$@"', desc = "Cursor" },
 ]
